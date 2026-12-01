@@ -29,7 +29,7 @@ h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); }
 h3 { font-size: 1.2rem; }
 p, ul { margin: 0; }
 
-.wrap { width: 100%; max-width: 1120px; margin-inline: auto; padding-left: var(--gutter-left); padding-right: var(--gutter-right); }
+.wrap { width: 100%; max-width: 1240px; margin-inline: auto; padding-left: var(--gutter-left); padding-right: var(--gutter-right); }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 16px; z-index: 5; padding: 10px 16px; background: var(--card); }
 
@@ -37,6 +37,7 @@ p, ul { margin: 0; }
 .top { background: var(--sky); }
 .top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-block: 14px; }
 .brand img { width: 118px; }
+.top nav { margin-left: auto; }
 .links { display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 0; list-style: none; font-weight: 650; }
 .links a { display: inline-block; padding-block: 8px; color: var(--ink); text-decoration: none; }
 .links a:hover, .links a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--water); }
@@ -49,7 +50,27 @@ p, ul { margin: 0; }
 .pitch .lead { max-width: 34ch; color: var(--ink); font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.5; }
 .soon { padding: 12px 22px; border-radius: 999px; background: var(--ink); color: #ffffff; font-family: var(--display); font-weight: 700; }
 .shot { width: 100%; border: 6px solid #ffffff; border-radius: 34px; box-shadow: 0 22px 48px rgb(20 40 127 / 0.2); }
-.hero .shot { max-width: 320px; justify-self: center; }
+
+/* Playable demo. The picture shows instead if the script can't run. */
+.demo { display: grid; gap: 12px; width: 100%; max-width: 370px; justify-self: center; }
+.demo.ready > .shot, .demo:not(.ready) > :not(.shot) { display: none; }
+.progress { position: relative; height: 30px; overflow: hidden; border: 3px solid #ffffff; border-radius: 999px; background: #7d78bd; }
+.progress .bar { position: absolute; inset: 0 auto 0 0; width: 0; background: #0a78cf; }
+.progress .percent { position: relative; display: block; color: #ffffff; font: 800 0.82rem/24px var(--display); text-align: center; text-shadow: 0 1px 3px rgb(20 40 127 / 0.9); }
+.stage { position: relative; aspect-ratio: 2 / 3; }
+.stage canvas { display: block; width: 100%; height: 100%; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+/* Swipes scroll the page as usual until someone starts playing. */
+.playing canvas { touch-action: none; cursor: crosshair; }
+.button { min-height: 48px; padding: 10px 24px; border: 3px solid #ffffff; border-radius: 999px; background: #0867c8; color: #ffffff; font: 800 1.1rem/1.2 var(--display); cursor: pointer; box-shadow: 0 6px 16px rgb(20 40 127 / 0.3); }
+.button:hover { background: #0757ab; }
+.button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.button[hidden], .tools[hidden] { display: none; }
+.play { justify-self: center; }
+.tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.small { min-height: 44px; padding: 8px 18px; font-size: 0.98rem; box-shadow: none; }
+.status, .hint { color: var(--ink); font-size: 0.95rem; text-align: center; }
+.status { font-weight: 700; }
+.status:empty { display: none; }
 .current { display: block; width: 100%; height: clamp(54px, 8vw, 96px); margin-bottom: -1px; }
 
 .section { padding-block: 64px; }

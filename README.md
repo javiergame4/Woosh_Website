@@ -20,6 +20,6 @@ Draw a current with your finger and sweep every bead into its matching drain.
 ## Website
 
 This repository has the Woosh! website, including its [support](support.html) and [privacy](privacy.html) pages. **The game's code is not here.**
-The website doesn't add cookies, analytics or ads, and doesn't load files from other websites. GitHub hosts it.
+It includes a small playable demo. The website doesn't add cookies, analytics or ads, and doesn't load files from other websites. GitHub hosts it.
 
 &copy; 2026 One Life Studios. All rights reserved. The Woosh! name, logo, images and website may not be reused without permission.
