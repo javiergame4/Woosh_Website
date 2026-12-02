@@ -37,7 +37,8 @@
           <ul>
             <li>You don't need an account, and the game doesn't ask for your name, email address or contacts.</li>
             <li>Your progress is saved on your device. We don't have our own game servers.</li>
-            <li>Google provides ads, Apple handles payments, and Unity provides the game engine and purchase tools. <strong>They may collect information, as explained below.</strong></li>
+            <li>Google provides ads and Firebase play and crash reports. Apple handles payments, and Unity provides the game engine and purchase tools. <strong>They may collect information, as explained below.</strong></li>
+            <li>Firebase reports are off in the EU, UK and Switzerland, and you can turn them off anywhere in <strong>Settings &gt; Share Data</strong>.</li>
             <li>We ask Google for non-personalized ads. They still use some information.</li>
           </ul>
         </section>
@@ -58,13 +59,24 @@
                   <td>IP address and the approximate location worked out from it; device, app or advertising identifiers, where available and allowed; ads seen and how you interact with them; app activity, such as launches; crash, diagnostic and performance information; and your consent choices</td></tr>
                 <tr><td><strong>Unity game engine and purchase tools</strong><br>To run the game, find problems, run and support purchases, and for analytics</td>
                   <td>Purchase and transaction information; app, installation, user, session or device identifiers; device model, system version and language; country, which may be worked out from your IP address; and usage, performance, crash and diagnostic information</td></tr>
+                <tr><td><strong>Google Firebase Analytics and Crashlytics</strong><br>To understand how the game is played, such as which levels players finish, and to find and fix crashes</td>
+                  <td>What happens in the game, such as levels started and finished, stars, swipes, time played and styles unlocked; crash, performance and diagnostic information; device and app details, such as the model, system version and game version; an app instance ID; and the approximate location worked out from your IP address</td></tr>
                 <tr><td><strong>Apple</strong><br>To process payments, refunds and restored purchases</td>
                   <td>Your Apple Account, payment and purchase information. <strong>We never receive your full payment card number.</strong> Apple tells the game which purchases you own. Apple may also give us sales reports, and app analytics or crash reports based on your settings</td></tr>
               </tbody>
             </table>
           </div>
           <p>Partners collect this information through their tools in the game, or when you use their services. Google may share some of it with other companies that help show or measure ads. We may see reports about ads, sales and how the game works.</p>
-          <p>Their own policies explain more: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+          <p>Their own policies explain more: <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://policies.google.com/privacy">Google</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity</a> and <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
+        </section>
+
+        <section>
+          <h2>Play and crash reports</h2>
+          <p>When the game starts, it asks Google's consent tool whether consent is needed where you are. Firebase stays off until it answers.
+          It switches on only if no consent is needed and <strong>Settings &gt; Share Data</strong> is on. In the EU, the UK, Switzerland and
+          anywhere else Google's tool says consent is needed, it stays off.</p>
+          <p>Turning off Share Data stops new reports from this device. Firebase isn't used to personalize ads, and the game doesn't send Apple's
+          identifier for vendors to Firebase. Test builds are labelled, so they're kept apart from real players' reports.</p>
         </section>
 
         <section>
@@ -96,13 +108,14 @@
           <ul>
             <li><strong>On your device:</strong> game data stays until you reset or remove it. Device backups follow your backup settings.</li>
             <li><strong>Support emails:</strong> up to 12 months after we finish helping you, unless the law requires us to keep them longer.</li>
-            <li><strong>Partners:</strong> Google, Unity, Apple and GitHub decide how long they keep information, as explained in their policies.</li>
+            <li><strong>Partners:</strong> Google, including Firebase, Unity, Apple and GitHub decide how long they keep information, as explained in their policies.</li>
           </ul>
         </section>
 
         <section>
           <h2>Your choices and rights</h2>
           <ul>
+            <li><strong>Stop play and crash reports:</strong> turn off <strong>Settings &gt; Share Data</strong> in the game.</li>
             <li><strong>Change or withdraw ad consent:</strong> use <strong>Settings &gt; Privacy Choices</strong> in the game, if it appears where you are.</li>
             <li><strong>Delete saved progress:</strong> use <strong>Settings &gt; Reset Progress</strong>. This doesn't remove everything: settings, purchase records, ad limits and some other details stay. Deleting the game and its data removes its files from your device. Copies can stay in your backups. Neither option cancels purchases or deletes information our partners have.</li>
             <li><strong>Ask us:</strong> depending on where you live, you may be able to ask to see, correct, delete, limit or receive a copy of your information, object to its use, or opt out of some sharing. Email <a href="mailto:contact@onelifestudios.io">contact@onelifestudios.io</a>.</li>
